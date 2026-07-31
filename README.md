@@ -123,4 +123,4 @@ If you find a bug or have an idea to improve the project, feel free to open an i
 
 ## License
 
-This project is licensed under the MIT License.
+Free and open source
